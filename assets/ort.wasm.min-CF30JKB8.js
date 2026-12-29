@@ -1,4 +1,4 @@
-import{u as o}from"./trabajador-CCLxT3U-.js";
+import{u as o}from"./trabajador-sywkbIp6.js";
 /*!
 * ONNX Runtime Web v1.31.1
 * Copyright (c) Microsoft Corporation. All rights reserved.
