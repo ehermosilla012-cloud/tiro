@@ -1,4 +1,4 @@
-import{u as o}from"./trabajador-b89UuV2-.js";
+import{t as o}from"./rolldown-runtime-I1t7kcUN.js";
 /*!
 * ONNX Runtime Web v1.31.1
 * Copyright (c) Microsoft Corporation. All rights reserved.

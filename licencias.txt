@@ -7,20 +7,24 @@ sus licencias. Ninguno fue modificado.
    Copyright The MediaPipe Authors (Google). Apache License 2.0 (texto A).
    https://github.com/google-ai-edge/mediapipe
 
-2. RTMPose S y M, entrenamiento Halpe26 (modelos)
+2. RTMPose T, S y M, entrenamiento Halpe26 (modelos)
    Copyright 2018-2020 Open-MMLab. Apache License 2.0 (texto A).
    https://github.com/open-mmlab/mmpose
 
-3. ONNX Runtime Web 1.31.1
+3. YOLOX Nano (modelo)
+   Copyright (c) 2021-2022 Megvii Inc. Apache License 2.0 (texto A).
+   https://github.com/Megvii-BaseDetection/YOLOX
+
+4. ONNX Runtime Web 1.31.1
    Copyright (c) Microsoft Corporation. Licencia MIT (texto B).
    Incluye código de terceros: ver licencias-onnxruntime.txt
    https://github.com/microsoft/onnxruntime
 
-4. Mediabunny 1.66.8
+5. Mediabunny 1.66.8
    Copyright (c) 2026-present, Vanilagy and contributors. Mozilla Public License 2.0 (texto C).
    Código fuente: https://github.com/Vanilagy/mediabunny
 
-5. React, React DOM 19.3.1 y Scheduler 0.28.0
+6. React, React DOM 19.3.1 y Scheduler 0.28.0
    Copyright (c) Meta Platforms, Inc. and affiliates. Licencia MIT (texto D).
    https://github.com/react/react
 
